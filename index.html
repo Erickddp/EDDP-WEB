@@ -1,662 +1,225 @@
 <!DOCTYPE html>
-<html lang="es">
-
+<html lang="es-MX">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ErickDDP | Regularización Fiscal y Automatización de Procesos</title>
-    <meta name="description"
-        content="Regularización fiscal y automatización de procesos para negocios en México. Tu contabilidad en orden, tecnología trabajando para ti. CDMX.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" type="image/png" href="images/logo.png">
-    <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saldo a favor 2026 · Declaración anual para asalariados | Erick Domínguez, C.P.</title>
+<meta name="description" content="Si trabajas con sueldo y pagaste médico, dentista, colegiaturas o hipoteca en 2026, puede que el SAT te deba dinero. Preventa de tu declaración anual: $800 pagando en diciembre.">
+<meta property="og:title" content="¿El SAT te debe dinero? Saldo a favor 2026">
+<meta property="og:description" content="Declaración anual para asalariados. Preventa $800 pagando en diciembre.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://web.erickddp.com/">
+<link rel="canonical" href="https://web.erickddp.com/">
+<meta name="theme-color" content="#0f5c43">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f5c43%27/%3E%3Ctext x=%2732%27 y=%2743%27 font-size=%2730%27 font-family=%27Arial%27 font-weight=%27900%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EED%3C/text%3E%3C/svg%3E">
+<style>
+:root{--ink:#12231c;--muted:#56665f;--bg:#f6f4ee;--card:#fff;--green:#0f5c43;--green2:#14805c;--gold:#e8a33d;--line:#e3dfd3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{padding:18px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;letter-spacing:-.02em}
+.logo span{color:var(--green2)}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:12px;border:0;cursor:pointer;font-size:17px;transition:transform .15s,background .15s}
+.btn:hover{background:var(--green2);transform:translateY(-1px)}
+.btn.small{padding:9px 14px;font-size:15px}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.hero{padding:40px 0 56px}
+.tag{display:inline-block;background:#fff3dd;color:#8a5a10;font-weight:700;font-size:14px;padding:6px 12px;border-radius:99px;margin-bottom:18px}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.05;letter-spacing:-.03em;max-width:15ch}
+h1 em{font-style:normal;color:var(--green2)}
+.lead{font-size:19px;color:var(--muted);max-width:56ch;margin:18px 0 26px}
+.price-strip{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:18px;color:var(--muted);font-size:15px}
+.price-strip b{color:var(--ink)}
+section{padding:52px 0}
+h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;line-height:1.15;margin-bottom:14px}
+.sub{color:var(--muted);max-width:60ch;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{font-size:17px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px}
+.ico{font-size:26px;margin-bottom:8px}
+.steps{counter-reset:s;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;margin-bottom:10px}
+.alert{background:#fff3dd;border-left:5px solid var(--gold);border-radius:12px;padding:18px 20px;margin-top:22px}
+.offer{background:var(--green);color:#fff;border-radius:24px;padding:34px 26px;display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:center}
+.offer .big{font-size:64px;font-weight:900;letter-spacing:-.04em;line-height:1}
+.offer .big small{font-size:20px;font-weight:600;opacity:.8}
+.offer ul{list-style:none;display:grid;gap:8px}
+.offer li::before{content:"✓ ";color:var(--gold);font-weight:900}
+.offer .note{opacity:.85;font-size:14px;margin-top:8px}
+.quiz{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.q{margin-bottom:18px}
+.q p{font-weight:700;margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{border:1.5px solid var(--line);border-radius:10px;padding:9px 14px;cursor:pointer;font-size:15px;user-select:none}
+.opts input{display:none}
+.opts input:checked+span{color:var(--green);font-weight:700}
+.opts label:has(input:checked){border-color:var(--green);background:#eaf5ef}
+#res{display:none;margin-top:10px;padding:18px;border-radius:14px;background:#eaf5ef}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--muted);margin-top:8px;font-size:15px}
+footer{padding:36px 0 120px;color:var(--muted);font-size:14px}
+.me{display:flex;gap:16px;align-items:center}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:9;background:#fff;border-top:1px solid var(--line);padding:10px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 -6px 20px rgba(0,0,0,.06)}
+.bar small{color:var(--muted);font-size:13px;line-height:1.2}
+.bar .btn{background:#1fa855;padding:12px 16px;font-size:16px;white-space:nowrap}
+.count{display:inline-block;margin-left:8px;font-weight:800;color:#8a5a10}
+.trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:var(--muted)}
+.need{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:6px}
+.need div{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+@media(max-width:520px){.logo .full{display:none}}
+.avatar{width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:900;font-size:22px;flex:none}
+</style>
 </head>
-
 <body>
-    <div class="particles-container" id="particles"></div>
 
-    <nav class="navbar">
-        <div class="container navbar-content">
-            <a href="#" class="logo">
-                <img src="images/logo.png" alt="ErickDDP Logo" height="44"
-                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
-                <span class="logo-fallback"
-                    style="display:none; color: var(--primary-400); font-weight: 800; font-size: 1.25rem; font-family: var(--font-sans);">ErickDDP</span>
-            </a>
-            <div class="nav-links">
-                <a href="#servicios">Servicios</a>
-                <a href="#sobre-mi">Sobre mí</a>
-                <a href="#digitalizacion">Digitalización</a>
-                <a href="#contacto">Contacto</a>
-            </div>
-            <a href="https://wa.me/525534806184?text=Hola,%20quiero%20una%20consulta%20gratis" class="btn btn-primary btn-glow" target="_blank" rel="noopener">Consulta gratis</a>
-            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menú">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </nav>
+<header><div class="wrap">
+  <div class="logo">EDDP<span>.</span><span class="full" style="color:inherit"> Servicios Contables</span></div>
+  <a class="btn small" href="#diagnostico">Diagnóstico</a>
+</div></header>
 
-    <!-- Mobile Nav Overlay -->
-    <div class="mobile-nav-overlay" id="mobileNavOverlay">
-        <button class="close-btn" id="mobileNavClose" aria-label="Cerrar menú">✕</button>
-        <a href="#servicios">Servicios</a>
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#digitalizacion">Digitalización</a>
-        <a href="#contacto">Contacto</a>
-        <a href="https://wa.me/525534806184?text=Hola,%20quiero%20una%20consulta%20gratis" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Consulta gratis</a>
+<div class="hero"><div class="wrap">
+  <span class="tag">⏳ Preventa solo en diciembre<span class="count" id="count"></span></span>
+  <h1>Tu sueldo ya pagó impuestos. <em>Recupera lo que pagaste de más.</em></h1>
+  <p class="lead">Si en 2026 trabajaste con sueldo y pagaste médico, dentista, colegiaturas, lentes o hipoteca, es muy posible que el SAT te deba dinero. Yo hago tu declaración anual y tramito tu saldo a favor.</p>
+  <a class="btn" href="#diagnostico">Ver si me sale saldo a favor →</a>
+  <div class="price-strip"><span>Preventa <b>$800</b> pagando en diciembre</span>·<span>Se presenta en abril 2027</span>·<span>100% en línea</span></div>
+  <div class="trust"><span>✔ Contador público (C.P.)</span><span>✔ Clientes en CDMX y la frontera norte</span><span>✔ Te digo el resultado antes de presentar</span></div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>¿Qué gastos te pueden regresar dinero?</h2>
+  <p class="sub">Se llaman deducciones personales. Cuentan si están a tu nombre (o de tu pareja, hijos o papás que dependan de ti), las pagaste con tarjeta o transferencia y tienes la factura.</p>
+  <div class="grid">
+    <div class="card"><div class="ico">🩺</div><h3>Salud</h3><p>Médicos, dentista, psicólogo, nutriólogo, hospital, análisis y lentes graduados.</p></div>
+    <div class="card"><div class="ico">🎒</div><h3>Colegiaturas</h3><p>De preescolar a bachillerato, con sus topes por nivel. También el transporte escolar obligatorio.</p></div>
+    <div class="card"><div class="ico">🏠</div><h3>Hipoteca</h3><p>Los intereses reales de tu crédito de casa (Infonavit, Fovissste o banco).</p></div>
+    <div class="card"><div class="ico">🛡️</div><h3>Seguro de gastos médicos</h3><p>Las primas que pagaste tú, no las que paga tu empresa.</p></div>
+    <div class="card"><div class="ico">🐷</div><h3>Ahorro para el retiro</h3><p>Aportaciones voluntarias a tu Afore o a un plan personal de retiro.</p></div>
+    <div class="card"><div class="ico">🤝</div><h3>Donativos y funerales</h3><p>Donativos a instituciones autorizadas y gastos funerarios.</p></div>
+  </div>
+  <div class="alert"><b>Tip de diciembre:</b> pide YA tus facturas de doctor, dentista o lentes. Muchos negocios solo te facturan dentro del mes o del año, y sin factura ese gasto no cuenta.</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Así de simple</h2>
+  <div class="steps">
+    <div class="step"><h3>Apartas tu lugar</h3><p style="color:var(--muted)">Me escribes por WhatsApp, te hago unas preguntas y pagas la preventa de $800 en diciembre.</p></div>
+    <div class="step"><h3>Junto tus papeles</h3><p style="color:var(--muted)">Descargo tus facturas del SAT y reviso tu constancia de sueldos. Tú solo me mandas lo que falte.</p></div>
+    <div class="step"><h3>Presento en abril</h3><p style="color:var(--muted)">Hago tu declaración, la reviso contigo y la presento. Si hay saldo a favor, pido la devolución a tu cuenta.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="offer">
+    <div>
+      <div style="opacity:.85;font-weight:700">Preventa declaración anual 2026</div>
+      <div class="big">$800 <small>MXN</small></div>
+      <div class="note">Pagando antes del 31 de diciembre de 2026. Desde enero sube a $1,200.</div>
     </div>
-
-    <header class="hero">
-        <div class="container hero-content hero-centered">
-            <div class="hero-text">
-                <span class="hero-label reveal reveal-delay-1">Regularización Fiscal · Automatización de Procesos</span>
-                <h1 class="hero-title-main reveal reveal-delay-2">
-                    El SAT no perdona atrasos.<br>
-                    <span class="gradient-text">Pero tú no tienes que perder el sueño.</span>
-                </h1>
-                <p class="hero-subtitle reveal reveal-delay-3">
-                    Sistemas automatizados que mantienen tu contabilidad en orden, declaran a tiempo y te alertan <strong>antes</strong> de que haya problemas.
-                    <br><br>
-                    Sin reuniones interminables. Sin depender de horarios. <strong>Tecnología contable trabajando 24/7 para ti.</strong>
-                </p>
-                <div class="hero-actions reveal reveal-delay-3">
-                    <a href="https://wa.me/525534806184?text=Hola,%20quiero%20una%20consulta%20gratis" class="btn btn-primary btn-lg btn-glow" target="_blank" rel="noopener">📱 Consulta Gratis por WhatsApp</a>
-                    <a href="#servicios" class="btn btn-outline btn-lg">Ver servicios</a>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="arrow">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </header>
-
-
-
-
-
-
-
-
-
-    <section class="social-proof">
-        <div class="container">
-            <p class="badges-intro">Respaldado por formación dual: contabilidad tradicional + tecnología moderna</p>
-            <div class="badges-row">
-                <div class="badge glass-pill">🎓 Contador Público <br> Ced. 13758780</div>
-                <div class="badge glass-pill">🤖 Lic. en IA <br> Mat. 010818927</div>
-                <div class="badge glass-pill">📍 México, CDMX <br> <small>Disponible remoto</small></div>
-                <div class="badge glass-pill">⭐ +6 años <br> <small>Experiencia activa</small></div>
-            </div>
-        </div>
-    </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <!-- SECCIÓN REGULARIZACIÓN FISCAL -->
-    <section class="fiscal-explainer">
-        <div class="container">
-            <h2 class="section-title reveal">¿Qué es la <span class="text-accent">Regularización Fiscal</span>?</h2>
-            <p class="simple-explanation reveal">
-                Es poner al corriente tus obligaciones con el SAT cuando has tenido atrasos,
-                errores o simplemente no sabías que debías presentar algo.
-                <br><br>
-                <strong>No es evasión, es corrección.</strong> Y hacerlo a tiempo evita multas
-                exageradas, restricciones en tu RFC y problemas legales que pueden frenar tu negocio.
-            </p>
-            <div class="explainer-cards">
-                <div class="explainer-card reveal reveal-delay-1">
-                    <h3>📄 Declaraciones Atrasadas</h3>
-                    <p>Presentar lo que no se declaró a tiempo, con cálculo correcto de multas y recargos.</p>
-                </div>
-                <div class="explainer-card reveal reveal-delay-2">
-                    <h3>🔄 Declaraciones Complementarias</h3>
-                    <p>Corregir errores en declaraciones ya presentadas para evitar problemas futuros.</p>
-                </div>
-                <div class="explainer-card reveal reveal-delay-3">
-                    <h3>📊 Reconstrucción Contable</h3>
-                    <p>Organizar registros que nunca se llevaron o se llevaron mal, sin drama.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="servicios" class="services">
-        <div class="container">
-            <h2 class="section-title reveal">Cómo te ayudamos a <span class="gradient-text">mantener todo en orden</span></h2>
-            <p class="services-intro reveal">Desde cumplir con el SAT hasta automatizar tu operación diaria. Cada servicio diseñado para ahorrarte tiempo y evitar problemas.</p>
-            <div class="services-grid">
-
-
-
-
-
-
-
-                <!-- Card 6 -->
-                <div class="flip-card" id="card-fiscal">
-                    <div class="flip-card-inner">
-                        <div class="flip-card-front">
-                            <img src="images/6.png" alt="Regularización Fiscal">
-                            <div class="card-overlay">
-                                <h3>Regularización Fiscal</h3>
-                            </div>
-                        </div>
-                        <div class="flip-card-back">
-                            <h3>Poner al día sin drama</h3>
-                            <p>Declara lo atrasado, corrige errores y vuelve a estar en regla con el SAT. Con plan de pago si se necesita.</p>
-                            <div class="tags">
-                                <span class="tag">Atrasos SAT</span>
-                                <span class="tag">Complementarias</span>
-                                <span class="tag">Sin multas exageradas</span>
-                            </div>
-                            <button class="btn btn-sm btn-outline">Más info</button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 1 -->
-                <div class="flip-card" id="card-sat">
-                    <div class="flip-card-inner">
-                        <div class="flip-card-front">
-                            <img src="images/1.png" alt="Declaración Anual">
-                            <div class="card-overlay">
-                                <h3>Declaración Anual / SAT</h3>
-                            </div>
-                        </div>
-                        <div class="flip-card-back">
-                            <h3>Automatizada con myfiscal</h3>
-                            <p>Tú solo revisas y apruebas. El proceso corre solo: cálculo, presentación y confirmación ante el SAT.</p>
-                            <div class="tags">
-                                <span class="tag">myfiscal</span>
-                                <span class="tag">Devoluciones ISR</span>
-                                <span class="tag">Cero errores</span>
-                            </div>
-                            <button class="btn btn-sm btn-outline">Más info</button>
-                        </div>
-                    </div>
-                </div>
-                <!-- Card 2 -->
-                <div class="flip-card" id="card-mensual">
-                    <div class="flip-card-inner">
-                        <div class="flip-card-front">
-                            <img src="images/2.png" alt="Contabilidad Mensual">
-                            <div class="card-overlay">
-                                <h3>Contabilidad Mensual</h3>
-                            </div>
-                        </div>
-                        <div class="flip-card-back">
-                            <h3>Integrada con contador plan anual</h3>
-                            <p>Reportes automáticos cada mes. Sabes cómo va tu negocio sin necesitar una reunión para cada número.</p>
-                            <div class="tags">
-                                <span class="tag">contador plan anual</span>
-                                <span class="tag">Reportes auto</span>
-                                <span class="tag">Control real</span>
-                            </div>
-                            <button class="btn btn-sm btn-outline">Más info</button>
-                        </div>
-                    </div>
-                </div>
-                <!-- Card 4 -->
-                <div class="flip-card" id="card-plataformas">
-                    <div class="flip-card-inner">
-                        <div class="flip-card-front">
-                            <img src="images/4.png" alt="Integración Plataformas">
-                            <div class="card-overlay">
-                                <h3>Presencia en Plataformas Digitales</h3>
-                            </div>
-                        </div>
-                        <div class="flip-card-back">
-                            <h3>Tu negocio en más lugares</h3>
-                            <p>Publica y posiciona tu negocio en plataformas digitales para llegar a más clientes.</p>
-                            <div class="tags">
-                                <span class="tag">Marketplace</span>
-                                <span class="tag">Redes Sociales</span>
-                                <span class="tag">Servicios Online</span>
-                            </div>
-                            <button class="btn btn-sm btn-outline">Más info</button>
-                        </div>
-                    </div>
-                </div>
-                <!-- Card 3 -->
-                <div class="flip-card" id="card-web">
-                    <div class="flip-card-inner">
-                        <div class="flip-card-front">
-                            <img src="images/3.png" alt="Página Web Profesional">
-                            <div class="card-overlay">
-                                <h3>Página Web Profesional</h3>
-                            </div>
-                        </div>
-                        <div class="flip-card-back">
-                            <h3>Tu negocio visible en internet</h3>
-                            <p>Un sitio web profesional que genere confianza y atraiga nuevos clientes.</p>
-                            <div class="tags">
-                                <span class="tag">Sitio Web</span>
-                                <span class="tag">Dominio y Hosting</span>
-                                <span class="tag">SEO básico</span>
-                            </div>
-                            <button class="btn btn-sm btn-outline">Más info</button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 5 -->
-                <div class="flip-card" id="card-ia">
-                    <div class="flip-card-inner">
-                        <div class="flip-card-front">
-                            <img src="images/5.png" alt="Automatización IA">
-                            <div class="card-overlay">
-                                <h3>Automatización con IA</h3>
-                            </div>
-                        </div>
-                        <div class="flip-card-back">
-                            <h3>Lo que tardaba horas, ahora toma minutos</h3>
-                            <p>Flujos de trabajo que capturan, organizan y responden solos. Tu tiempo vale demasiado para gastarlo en tareas repetitivas.</p>
-                            <div class="tags">
-                                <span class="tag">n8n · Make</span>
-                                <span class="tag">IA</span>
-                                <span class="tag">Scripts</span>
-                            </div>
-                            <button class="btn btn-sm btn-outline">Más info</button>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <!-- SECCIÓN TESTIMONIOS -->
-    <section class="testimonials" id="testimonios">
-        <div class="container">
-            <h2 class="section-title reveal">Resultados reales de <span class="gradient-text">clientes reales</span></h2>
-            <p class="testimonials-intro reveal">No son casos inventados ni promesas vacías. Son negocios y profesionales que encontraron claridad fiscal y eficiencia operativa con las mismas herramientas y procesos que usarás tú.</p>
-            <div class="testimonials-grid">
-
-                <div class="testimonial-card reveal reveal-delay-1">
-                    <div class="testimonial-header">
-                        <div class="client-initial">M.R.</div>
-                        <p class="client-occupation">Dueña de Cafetería</p>
-                    </div>
-                    <p class="testimonial-text">"Recuperé deducciones que no sabía que existían. Mi declaración anual pasó de ser un dolor de cabeza a una ventaja competitiva."</p>
-                </div>
-
-                <div class="testimonial-card reveal reveal-delay-2">
-                    <div class="testimonial-header">
-                        <div class="client-initial">C.L.</div>
-                        <p class="client-occupation">Freelance de Diseño</p>
-                    </div>
-                    <p class="testimonial-text">"Automatizó mi facturación y ahora solo me enfoco en crear. La plataforma myfiscal me cambió la vida profesional."</p>
-                </div>
-
-                <div class="testimonial-card reveal reveal-delay-3">
-                    <div class="testimonial-header">
-                        <div class="client-initial">J.P.</div>
-                        <p class="client-occupation">Director de Logística</p>
-                    </div>
-                    <p class="testimonial-text">"Regularizó 3 años de contabilidad atrasada sin drama. Profesional, discreto y con herramientas que realmente funcionan."</p>
-                </div>
-
-                <div class="testimonial-card reveal reveal-delay-1">
-                    <div class="testimonial-header">
-                        <div class="client-initial">A.G.</div>
-                        <p class="client-occupation">Consultora de Marketing</p>
-                    </div>
-                    <p class="testimonial-text">"Me explicó el SAT en lenguaje humano. Ahora entiendo mis obligaciones y duermo tranquila."</p>
-                </div>
-
-                <div class="testimonial-card reveal reveal-delay-2">
-                    <div class="testimonial-header">
-                        <div class="client-initial">R.S.</div>
-                        <p class="client-occupation">Gerente de Ventas</p>
-                    </div>
-                    <p class="testimonial-text">"Su enfoque con IA me permitió optimizar procesos que creía imposibles de mejorar. Resultados medibles desde el primer mes."</p>
-                </div>
-
-                <div class="testimonial-card reveal reveal-delay-3">
-                    <div class="testimonial-header">
-                        <div class="client-initial">L.M.</div>
-                        <p class="client-occupation">Emprendedor E-commerce</p>
-                    </div>
-                    <p class="testimonial-text">"Construyó un sistema que me avisa antes de que incumpla. Contador plan anual fue exactamente lo que mi negocio necesitaba."</p>
-                </div>
-
-            </div>
-            <p class="testimonials-disclaimer">
-                * Todos los testimonios son de clientes reales. Se utilizan iniciales para proteger su
-                confidencialidad y privacidad profesional. Datos verificables previa solicitud con consentimiento del cliente.
-            </p>
-        </div>
-    </section>
-
-
-    <section class="dashboard-metrics" id="metricas">
-        <div class="container">
-            <div class="metrics-header-mobile">
-                <span class="status-badge pulse">● Datos en tiempo real</span>
-            </div>
-            <div class="metrics-grid">
-                <div class="metric-item reveal">
-                    <div class="metric-viz">
-                        <svg viewBox="0 0 100 40" class="sparkline">
-                            <path d="M0,35 L10,32 L20,38 L30,25 L40,28 L50,15 L60,20 L70,8 L80,12 L90,5 L100,2" />
-                        </svg>
-                    </div>
-                    <span class="metric-number" data-target="26">0</span>
-                    <span class="metric-label">Negocios ordenados</span>
-                    <span class="item-status">Desde 2019</span>
-                </div>
-                <div class="metric-item reveal reveal-delay-1">
-                    <div class="metric-viz">
-                        <div class="experience-bar">
-                            <div class="bar-fill"></div>
-                        </div>
-                    </div>
-                    <span class="metric-number" data-target="6">0</span>
-                    <span class="metric-label">Años activo</span>
-                    <span class="item-status">Experiencia continua</span>
-                </div>
-                <div class="metric-item reveal reveal-delay-2">
-                    <div class="metric-viz">
-                        <div class="automation-pulse">
-                            <div class="pulse-ring"></div>
-                            <div class="pulse-dot"></div>
-                        </div>
-                    </div>
-                    <span class="metric-number" data-target="85" data-suffix="%">0%</span>
-                    <span class="metric-label">Procesos automatizados</span>
-                    <span class="item-status success">En clientes activos</span>
-                </div>
-                <div class="metric-item reveal reveal-delay-3">
-                    <div class="metric-viz">
-                        <div class="degrees-icon">
-                            <span>🎓</span>
-                            <span>🤖</span>
-                        </div>
-                    </div>
-                    <span class="metric-number" data-target="2">0</span>
-                    <span class="metric-label">Licenciaturas</span>
-                    <span class="item-status">Contaduría + IA</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <!-- SECCIÓN DIGITALIZACIÓN -->
-    <section id="digitalizacion" class="">
-        <div class="container">
-            <div class="digitalizacion-grid">
-                <div class="digitalizacion-text reveal">
-                    <span class="section-tag">Más allá de lo fiscal</span>
-                    <h2>Digitalización de <span class="gradient-text">tu operación completa</span></h2>
-                    <p class="digitalization-intro">
-                        Tener el SAT en orden es el primer paso. El siguiente es que tu negocio opere de forma más inteligente: procesos claros, datos organizados, decisiones basadas en información real.
-                        <br><br>
-                        No se trata de tecnología por tecnología. Se trata de que <strong>trabajes menos y vendas más</strong>.
-                    </p>
-                    <div class="digitalizacion-steps">
-                        <div class="digitalizacion-row reveal row-reveal">
-                            <div class="step-item">
-                                <div class="step-icon">1.</div>
-                                <div class="step-content">
-                                    <h4>📋 Diagnóstico operativo</h4>
-                                    <p>Revisamos cómo trabajas hoy: qué procesos son manuales, dónde se pierden datos y qué tareas te quitan tiempo sin agregar valor.</p>
-                                </div>
-                            </div>
-                            <div class="step-item">
-                                <div class="step-icon">2.</div>
-                                <div class="step-content">
-                                    <h4>🌐 Presencia digital estratégica</h4>
-                                    <p>Conectamos tu negocio con las plataformas donde ya están tus clientes: marketplaces, redes sociales, sitio web propio. Sin invertir de más.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="digitalizacion-row reveal row-reveal">
-                            <div class="step-item">
-                                <div class="step-icon">3.</div>
-                                <div class="step-content">
-                                    <h4>🤖 Automatización inteligente</h4>
-                                    <p>Flujos de trabajo que capturan pedidos, organizan datos, envían confirmaciones y generan reportes automáticamente. Sin código.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="digitalizacion-cta">
-                        <a href="https://wa.me/525534806184?text=Quiero%20digitalizar%20mi%20negocio" class="btn btn-outline btn-lg" target="_blank" rel="noopener" style="margin-top: 2rem; display: inline-flex;">Quiero digitalizar mi negocio</a>
-                    </div>
-                </div>
-
-
-
-
-                <div class="digitalizacion-visual reveal reveal-delay-2">
-                    <div class="platform-card emoji-scroll">
-                        <div class="platform-icon">🛵</div>
-                        <div class="platform-name">Uber Eats</div>
-                    </div>
-                    <div class="platform-card emoji-scroll">
-                        <div class="platform-icon">🚗</div>
-                        <div class="platform-name">DiDi Food</div>
-                    </div>
-                    <div class="platform-card emoji-scroll">
-                        <div class="platform-icon">🐰</div>
-                        <div class="platform-name">Rappi</div>
-                    </div>
-                    <div class="platform-card emoji-scroll">
-                        <div class="platform-icon">🌐</div>
-                        <div class="platform-name">Tu Página Web</div>
-                    </div>
-                    <div class="platform-card emoji-scroll">
-                        <div class="platform-icon">🤖</div>
-                        <div class="platform-name">n8n + IA</div>
-                    </div>
-                    <div class="platform-card emoji-scroll">
-                        <div class="platform-icon">📊</div>
-                        <div class="platform-name">Power BI</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <section id="sobre-mi" class="about-section">
-        <div class="container about-content">
-            <div class="about-image">
-                <img src="images/perfil.png" alt="Erick Domínguez Del Prado"
-                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
-                <div class="fallback-avatar">ED</div>
-            </div>
-            <div class="about-text">
-                <h2>El enfoque: <span class="gradient-text">contabilidad + tecnología</span></h2>
-                <div class="about-bio">
-                    <p>La mayoría de los contadores entienden de impuestos, pero no de sistemas. La mayoría de los desarrolladores entienden de código, pero no de finanzas.</p>
-                    <p>Este servicio nace de la combinación: <strong>Contador Público (Ced. 13758780)</strong> con formación en <strong>Inteligencia Artificial (Mat. 010818927)</strong>. Eso permite diseñar soluciones que no solo cumplan con el SAT, sino que también hagan tu operación más eficiente.</p>
-                    <p>El resultado: negocios que están en regla fiscalmente <em>y</em> operan con procesos claros, datos organizados y menos trabajo manual.</p>
-                </div>
-                <div class="skills-row">
-                    <span class="skill-tag">SAT</span>
-                    <span class="skill-tag">CFDI 4.0</span>
-                    <span class="skill-tag">DIOT</span>
-                    <span class="skill-tag">Power BI</span>
-                    <span class="skill-tag">n8n</span>
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">Automatización</span>
-                    <span class="skill-tag">Páginas Web</span>
-                </div>
-                <a href="https://erickddp.com" target="_blank" class="link-arrow">Ver portafolio completo →</a>
-            </div>
-        </div>
-    </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <!-- SECCIÓN CONTACTO -->
-    <section id="contacto" class="final-cta">
-        <div class="container">
-            <h2 class="cta-title reveal">¿Listo para poner orden?</h2>
-            <p class="cta-description reveal reveal-delay-1">
-                Primera consulta <strong>completamente gratis</strong>.
-                Revisamos tu situación, identificamos prioridades y decides si te hace sentido avanzar.
-                <br>Sin compromiso. Sin letras chicas.
-            </p>
-            <a href="https://wa.me/525534806184?text=Hola,%20quiero%20una%20consulta%20gratis" class="btn-whatsapp-large reveal reveal-delay-2" target="_blank" rel="noopener">
-                📱 Agenda tu consulta gratis por WhatsApp
-            </a>
-            <p class="cta-footer-note reveal reveal-delay-3">Respuesta en menos de 24 horas hábiles · Disponible lun-vie 9am-7pm CDMX</p>
-        </div>
-    </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <img src="images/logo.png" alt="ErickDDP Logo" height="30">
-                    <p class="copyright">© 2025 ErickDDP Servicios. Todos los derechos reservados. · Ciudad de México
-                    </p>
-                </div>
-                <div class="footer-links">
-                    <div class="col">
-                        <h4>Servicios</h4>
-                        <a href="#servicios">Declaraciones</a>
-                        <a href="#servicios">Contabilidad</a>
-                        <a href="#servicios">Desarrollo Web</a>
-                    </div>
-                    <div class="col">
-                        <h4>Legal</h4>
-                        <a href="aviso-privacidad.html">Aviso de Privacidad</a>
-                        <a href="legal.html#terminos">Términos de Servicio</a>
-                        <a href="legal.html#etica">Ética de Datos e IA</a>
-                    </div>
-                    <div class="col">
-                        <h4>Contacto</h4>
-                        <a href="https://wa.me/525534806184">WhatsApp</a>
-                        <a href="mailto:cperickd@gmail.com">Email</a>
-                        <a href="https://erickddp.com">Web Personal</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
+    <div>
+      <ul>
+        <li>Revisión de tus facturas y deducciones</li>
+        <li>Cálculo de tu saldo a favor (o a cargo, sin sorpresas)</li>
+        <li>Presentación ante el SAT en abril 2027</li>
+        <li>Solicitud de devolución a tu cuenta</li>
+        <li>Te atiendo yo, directo por WhatsApp</li>
+      </ul>
+      <a class="btn gold" style="margin-top:18px" id="ctaOffer" href="#">Apartar mi lugar por WhatsApp</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="diagnostico" style="padding-top:0"><div class="wrap">
+  <h2>Diagnóstico rápido (30 segundos)</h2>
+  <p class="sub">Contesta y te digo si vale la pena. Tus respuestas me llegan por WhatsApp, nada se guarda aquí.</p>
+  <form class="quiz" id="quiz">
+    <div class="q"><p>1. En 2026 trabajaste con sueldo (recibo de nómina)…</p><div class="opts">
+      <label><input type="radio" name="sueldo" value="Con un solo patrón"><span>Con un solo patrón</span></label>
+      <label><input type="radio" name="sueldo" value="Con dos o más patrones"><span>Con dos o más</span></label>
+      <label><input type="radio" name="sueldo" value="Dejé de trabajar antes de diciembre"><span>Dejé de trabajar antes de dic.</span></label>
+    </div></div>
+    <div class="q"><p>2. ¿Qué pagaste en 2026? (marca todos)</p><div class="opts">
+      <label><input type="checkbox" name="gasto" value="médico/dentista/psicólogo"><span>Médico / dentista / psicólogo</span></label>
+      <label><input type="checkbox" name="gasto" value="lentes graduados"><span>Lentes graduados</span></label>
+      <label><input type="checkbox" name="gasto" value="colegiaturas"><span>Colegiaturas</span></label>
+      <label><input type="checkbox" name="gasto" value="hipoteca"><span>Hipoteca</span></label>
+      <label><input type="checkbox" name="gasto" value="seguro de gastos médicos"><span>Seguro de gastos médicos</span></label>
+      <label><input type="checkbox" name="gasto" value="ahorro voluntario Afore"><span>Ahorro voluntario Afore</span></label>
+    </div></div>
+    <div class="q"><p>3. ¿Pagaste con tarjeta o transferencia y pediste factura?</p><div class="opts">
+      <label><input type="radio" name="factura" value="Sí, tengo facturas"><span>Sí</span></label>
+      <label><input type="radio" name="factura" value="Algunas sí, otras no"><span>Algunas</span></label>
+      <label><input type="radio" name="factura" value="No pedí factura"><span>No</span></label>
+    </div></div>
+    <div class="q"><p>4. ¿Tienes e.firma o contraseña del SAT?</p><div class="opts">
+      <label><input type="radio" name="efirma" value="Tengo e.firma"><span>e.firma</span></label>
+      <label><input type="radio" name="efirma" value="Solo contraseña"><span>Solo contraseña</span></label>
+      <label><input type="radio" name="efirma" value="No tengo / no sé"><span>No sé</span></label>
+    </div></div>
+    <button class="btn" type="submit">Ver mi resultado</button>
+    <div id="res"></div>
+  </form>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Lo único que necesito de ti</h2>
+  <p class="sub">Si te falta algo, te digo cómo sacarlo. No necesitas saber nada de impuestos.</p>
+  <div class="need"><div>🪪 Tu RFC</div><div>🔐 e.firma o contraseña del SAT</div><div>🏦 CLABE de una cuenta a tu nombre</div><div>🧾 Tus facturas de gastos (yo las busco en el SAT)</div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>Si mi empresa ya hizo mi cálculo anual, ¿igual puedo declarar?</summary><p>Sí. Si no estás obligado, puedes presentar la anual de forma voluntaria precisamente para aplicar tus deducciones personales y pedir el saldo a favor.</p></details>
+  <details><summary>¿Cuánto me van a regresar?</summary><p>Depende de tu sueldo, de cuánto te retuvieron y de tus gastos con factura. No te prometo cifras antes de revisar; lo que sí te prometo es decirte el resultado antes de presentar.</p></details>
+  <details><summary>¿Y si me sale saldo a cargo?</summary><p>Te lo digo antes de presentar y vemos opciones. Por eso conviene revisarlo con tiempo y no el 29 de abril.</p></details>
+  <details><summary>¿Por qué pagar en diciembre?</summary><p>Porque en abril se satura todo. Apartando ahora tienes tu lugar, pagas $800 en vez de $1,200 y te da tiempo de juntar facturas que todavía puedes pedir.</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="card me">
+    <div class="avatar">ED</div>
+    <div><b>Erick Domínguez Del Prado, C.P.</b><p style="color:var(--muted);font-size:15px">Contador público en CDMX. Llevo contabilidad de personas físicas, RESICO y empresas, y uso tecnología para que el trámite sea rápido y claro. Te atiendo yo, no un call center.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>EDDP Servicios Contables · erickddp.com · <a href="https://erickddp.com/aviso-privacidad.html">Aviso de privacidad</a></p>
+  <p style="margin-top:6px">La información de esta página es general. El resultado de tu declaración depende de tus datos y de las reglas vigentes del SAT.</p>
+</div></footer>
+
+<div class="bar"><small><b style="color:var(--ink)">Preventa $800</b><br>pagando en diciembre</small><a class="btn" id="ctaFloat" href="#">💬 Apartar por WhatsApp</a></div>
+
+<script>
+var WA="525534806184", NL=String.fromCharCode(10);
+function wa(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t);}
+var qs=new URLSearchParams(location.search), src=[qs.get("utm_source")||qs.get("src"),qs.get("utm_content")||qs.get("ad")].filter(Boolean).join("/");
+var base="Hola Erick, vengo de tu página. Quiero la preventa de mi declaración anual 2026 (saldo a favor)."+(src?" [origen: "+src+"]":"");
+(function(){var end=new Date("2026-12-31T23:59:59-06:00"),d=Math.ceil((end-new Date())/86400000),c=document.getElementById("count");
+if(d>1){c.textContent="· quedan "+d+" días";}else if(d===1){c.textContent="· último día";}else{c.textContent="· terminó";}})();
+document.getElementById("ctaOffer").href=wa(base);
+document.getElementById("ctaFloat").href=wa(base);
+document.getElementById("quiz").addEventListener("submit",function(e){
+  e.preventDefault();
+  var f=e.target, g=function(n){var x=f.querySelector('input[name="'+n+'"]:checked');return x?x.value:"sin contestar";};
+  if(!f.querySelector("input:checked")){alert("Contesta al menos una pregunta 🙂");return;}
+  var gastos=[].map.call(f.querySelectorAll('input[name="gasto"]:checked'),function(x){return x.value;});
+  var pts=gastos.length*2+(g("factura")==="Sí, tengo facturas"?2:g("factura")==="Algunas sí, otras no"?1:0)+(g("sueldo")==="Dejé de trabajar antes de diciembre"?2:0);
+  var msg, r=document.getElementById("res");
+  if(pts>=4){msg="<b>Pinta muy bien 🎉</b> Tienes buenas probabilidades de saldo a favor. Aparta tu lugar y lo reviso.";}
+  else if(pts>=2){msg="<b>Vale la pena revisarlo 👀</b> Con tus datos puede salir algo. Escríbeme y lo vemos.";}
+  else{msg="<b>Revisémoslo juntos.</b> Aun sin muchos gastos, si dejaste de trabajar o tuviste dos patrones conviene checarlo.";}
+  if(g("sueldo")==="Con dos o más patrones"){msg+="<br><br>Ojo: con dos patrones casi siempre estás obligado a presentar la anual, así que mejor hacerla bien y a tiempo.";}
+  var t=base+NL+NL+"Mi diagnóstico:"+NL+"• Sueldo: "+g("sueldo")+NL+"• Gastos: "+(gastos.join(", ")||"ninguno")+NL+"• Facturas: "+g("factura")+NL+"• SAT: "+g("efirma");
+  r.innerHTML=msg+'<br><br><a class="btn" href="'+wa(t)+'">Mandar mi diagnóstico por WhatsApp</a>';
+  r.style.display="block";
+  r.scrollIntoView({behavior:"smooth",block:"center"});
+});
+</script>
 </body>
-
 </html>

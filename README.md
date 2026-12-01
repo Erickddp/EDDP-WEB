@@ -4,4 +4,4 @@ Landing de preventa de la declaración anual 2026 para asalariados. Publicada en
 
 - `index.html`: la página completa (HTML, CSS y JS en un solo archivo).
 - `saldo-a-favor.html`: redirige a la raíz, conservando los parámetros `utm`.
-- El sitio anterior (servicios contables + IA) quedó guardado en el tag `sitio-anterior`.
+- El sitio anterior (servicios contables + IA) quedó en el historial de git, commit `a74e796`.

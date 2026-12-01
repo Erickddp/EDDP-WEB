@@ -12,7 +12,7 @@ Single-page landing for **EDDP Servicios Contables**: preventa de la declaració
 - `saldo-a-favor.html` — Redirect to `/`, preserving the query string.
 - `CNAME` — Custom domain `web.erickddp.com` (DNS at GoDaddy: CNAME `web` → `erickddp.github.io`).
 
-The previous multi-section site (services, legal pages, styles.css, script.js) lives in git tag `sitio-anterior`.
+The previous multi-section site (services, legal pages, styles.css, script.js) is in git history at commit `a74e796`.
 
 ## Rules
 
