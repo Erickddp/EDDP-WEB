@@ -1,44 +1,7 @@
-# ErickDDP Servicios - Landing Page
+# EDDP Servicios Contables · Saldo a favor 2026
 
-Esta carpeta contiene el código fuente de la landing page para ErickDDP Servicios.
+Landing de preventa de la declaración anual 2026 para asalariados. Publicada en https://web.erickddp.com/ con GitHub Pages (rama `main`).
 
-## Estructura
-- `index.html`: Estructura principal de la página.
-- `styles.css`: Estilos visuales (Dark Mode, Glassmorphism).
-- `script.js`: Lógica de animaciones e interacciones.
-- `images/`: Carpeta para las imágenes.
-
-## Imágenes Necesarias
-Agregar en la carpeta `images/`:
-
-1. `logo.png` (Logo, aprox 44px de alto)
-2. `perfil.png` (Foto de perfil - sección Sobre mí)
-3. `1.png` a `6.png` (Imágenes de las tarjetas de servicios)
-
-## Configuración del Webhook
-El código del formulario Make/n8n está **comentado** en `script.js` (bloque `LEAD FORM MAKE WEBHOOK`).
-Para reactivarlo, descomentar ese bloque y reemplazar la URL del webhook.
-
-## Cambios Recientes
-
-### Posicionamiento Actualizado
-- Hero centrado con nuevo tagline: Regularización Fiscal · Automatización de Procesos
-- Descripción que menciona trabajo principal (80% en empresa) y herramientas automatizadas (myfiscal, contador plan anual)
-
-### Nuevas Secciones
-- **Regularización Fiscal**: Explicador de qué es y cómo funciona (entre social-proof y servicios)
-- **Testimonios**: 6 reseñas de clientes reales con iniciales por confidencialidad (después de servicios)
-
-### Servicios Actualizados
-- "Asesoría Fiscal" → "Regularización Fiscal" con enfoque en poner al día sin drama
-- Declaración Anual: menciona automatización con myfiscal
-- Contabilidad Mensual: menciona contador plan anual y reportes automáticos
-- Automatización IA: énfasis en horas → minutos
-
-### Contacto Simplificado
-- Formulario Make/webhook comentado en `script.js` (disponible para reactivación futura)
-- Solo WhatsApp como método de contacto principal
-
-## Deploy
-
-GitHub Pages en `web.erickddp.com`. Push a `main` publica el sitio.
+- `index.html`: la página completa (HTML, CSS y JS en un solo archivo).
+- `saldo-a-favor.html`: redirige a la raíz, conservando los parámetros `utm`.
+- El sitio anterior (servicios contables + IA) quedó guardado en el tag `sitio-anterior`.
