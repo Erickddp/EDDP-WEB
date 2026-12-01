@@ -7,6 +7,11 @@
 <meta name="description" content="Si trabajas con sueldo y pagaste médico, dentista, colegiaturas o hipoteca en 2026, puede que el SAT te deba dinero. Preventa de tu declaración anual: $800 pagando en diciembre.">
 <meta property="og:title" content="¿El SAT te debe dinero? Saldo a favor 2026">
 <meta property="og:description" content="Declaración anual para asalariados. Preventa $800 pagando en diciembre.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://n8n.erickddp.com/webhook/saldo-a-favor">
+<link rel="canonical" href="https://n8n.erickddp.com/webhook/saldo-a-favor">
+<meta name="theme-color" content="#0f5c43">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f5c43%27/%3E%3Ctext x=%2732%27 y=%2743%27 font-size=%2730%27 font-family=%27Arial%27 font-weight=%27900%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EED%3C/text%3E%3C/svg%3E">
 <style>
 :root{--ink:#12231c;--muted:#56665f;--bg:#f6f4ee;--card:#fff;--green:#0f5c43;--green2:#14805c;--gold:#e8a33d;--line:#e3dfd3}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -58,25 +63,33 @@ h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;line-height:1.15;margin-
 details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
 summary{font-weight:700;cursor:pointer}
 details p{color:var(--muted);margin-top:8px;font-size:15px}
-footer{padding:36px 0 110px;color:var(--muted);font-size:14px}
-.float{position:fixed;right:16px;bottom:16px;z-index:9;background:#25d366;color:#fff;text-decoration:none;font-weight:800;padding:14px 18px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+footer{padding:36px 0 120px;color:var(--muted);font-size:14px}
 .me{display:flex;gap:16px;align-items:center}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:9;background:#fff;border-top:1px solid var(--line);padding:10px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 -6px 20px rgba(0,0,0,.06)}
+.bar small{color:var(--muted);font-size:13px;line-height:1.2}
+.bar .btn{background:#1fa855;padding:12px 16px;font-size:16px;white-space:nowrap}
+.count{display:inline-block;margin-left:8px;font-weight:800;color:#8a5a10}
+.trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:var(--muted)}
+.need{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:6px}
+.need div{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+@media(max-width:520px){.logo .full{display:none}}
 .avatar{width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:900;font-size:22px;flex:none}
 </style>
 </head>
 <body>
 
 <header><div class="wrap">
-  <div class="logo">EDDP<span>.</span> Servicios Contables</div>
-  <a class="btn small" href="#diagnostico">Diagnóstico gratis</a>
+  <div class="logo">EDDP<span>.</span><span class="full" style="color:inherit"> Servicios Contables</span></div>
+  <a class="btn small" href="#diagnostico">Diagnóstico</a>
 </div></header>
 
 <div class="hero"><div class="wrap">
-  <span class="tag">⏳ Preventa solo en diciembre</span>
+  <span class="tag">⏳ Preventa solo en diciembre<span class="count" id="count"></span></span>
   <h1>Tu sueldo ya pagó impuestos. <em>Recupera lo que pagaste de más.</em></h1>
   <p class="lead">Si en 2026 trabajaste con sueldo y pagaste médico, dentista, colegiaturas, lentes o hipoteca, es muy posible que el SAT te deba dinero. Yo hago tu declaración anual y tramito tu saldo a favor.</p>
   <a class="btn" href="#diagnostico">Ver si me sale saldo a favor →</a>
   <div class="price-strip"><span>Preventa <b>$800</b> pagando en diciembre</span>·<span>Se presenta en abril 2027</span>·<span>100% en línea</span></div>
+  <div class="trust"><span>✔ Contador público (C.P.)</span><span>✔ Clientes en CDMX y la frontera norte</span><span>✔ Te digo el resultado antes de presentar</span></div>
 </div></div>
 
 <section><div class="wrap">
@@ -155,11 +168,16 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px}
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
+  <h2>Lo único que necesito de ti</h2>
+  <p class="sub">Si te falta algo, te digo cómo sacarlo. No necesitas saber nada de impuestos.</p>
+  <div class="need"><div>🪪 Tu RFC</div><div>🔐 e.firma o contraseña del SAT</div><div>🏦 CLABE de una cuenta a tu nombre</div><div>🧾 Tus facturas de gastos (yo las busco en el SAT)</div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
   <h2>Preguntas frecuentes</h2>
   <details><summary>Si mi empresa ya hizo mi cálculo anual, ¿igual puedo declarar?</summary><p>Sí. Si no estás obligado, puedes presentar la anual de forma voluntaria precisamente para aplicar tus deducciones personales y pedir el saldo a favor.</p></details>
   <details><summary>¿Cuánto me van a regresar?</summary><p>Depende de tu sueldo, de cuánto te retuvieron y de tus gastos con factura. No te prometo cifras antes de revisar; lo que sí te prometo es decirte el resultado antes de presentar.</p></details>
   <details><summary>¿Y si me sale saldo a cargo?</summary><p>Te lo digo antes de presentar y vemos opciones. Por eso conviene revisarlo con tiempo y no el 29 de abril.</p></details>
-  <details><summary>¿Qué necesito?</summary><p>Tu RFC, e.firma o contraseña del SAT, una cuenta bancaria a tu nombre (CLABE) y tus facturas. Yo te digo exactamente qué falta.</p></details>
   <details><summary>¿Por qué pagar en diciembre?</summary><p>Porque en abril se satura todo. Apartando ahora tienes tu lugar, mejor precio y tiempo para juntar facturas que todavía puedes pedir.</p></details>
 </div></section>
 
@@ -171,21 +189,25 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px}
 </div></section>
 
 <footer><div class="wrap">
-  <p>EDDP Servicios Contables · erickddp.com · <a href="aviso-privacidad.html">Aviso de privacidad</a></p>
+  <p>EDDP Servicios Contables · erickddp.com · <a href="https://erickddp.com/aviso-privacidad.html">Aviso de privacidad</a></p>
   <p style="margin-top:6px">La información de esta página es general. El resultado de tu declaración depende de tus datos y de las reglas vigentes del SAT.</p>
 </div></footer>
 
-<a class="float" id="ctaFloat" href="#">💬 WhatsApp</a>
+<div class="bar"><small><b style="color:var(--ink)">Preventa $800</b><br>pagando en diciembre</small><a class="btn" id="ctaFloat" href="#">💬 Apartar por WhatsApp</a></div>
 
 <script>
 var WA="525534806184", NL=String.fromCharCode(10);
 function wa(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t);}
-var base="Hola Erick, vengo de tu página. Quiero la preventa de mi declaración anual 2026 (saldo a favor).";
+var qs=new URLSearchParams(location.search), src=[qs.get("utm_source")||qs.get("src"),qs.get("utm_content")||qs.get("ad")].filter(Boolean).join("/");
+var base="Hola Erick, vengo de tu página. Quiero la preventa de mi declaración anual 2026 (saldo a favor)."+(src?" [origen: "+src+"]":"");
+(function(){var end=new Date("2026-12-31T23:59:59-06:00"),d=Math.ceil((end-new Date())/86400000),c=document.getElementById("count");
+if(d>1){c.textContent="· quedan "+d+" días";}else if(d===1){c.textContent="· último día";}else{c.textContent="· terminó";}})();
 document.getElementById("ctaOffer").href=wa(base);
 document.getElementById("ctaFloat").href=wa(base);
 document.getElementById("quiz").addEventListener("submit",function(e){
   e.preventDefault();
   var f=e.target, g=function(n){var x=f.querySelector('input[name="'+n+'"]:checked');return x?x.value:"sin contestar";};
+  if(!f.querySelector("input:checked")){alert("Contesta al menos una pregunta 🙂");return;}
   var gastos=[].map.call(f.querySelectorAll('input[name="gasto"]:checked'),function(x){return x.value;});
   var pts=gastos.length*2+(g("factura")==="Sí, tengo facturas"?2:g("factura")==="Algunas sí, otras no"?1:0)+(g("sueldo")==="Dejé de trabajar antes de diciembre"?2:0);
   var msg, r=document.getElementById("res");

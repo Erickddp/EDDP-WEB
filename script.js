@@ -168,7 +168,7 @@ document.addEventListener('DOMContentLoaded', () => {
      * Solo se usa WhatsApp como método de contacto principal.
      * Descomentar si se necesita reactivar el formulario Make/n8n más adelante.
      *
-     * const MAKE_WEBHOOK_URL = 'https://hook.us2.make.com/ocfah09brrq8gef6ageov2w2dl6mj2do';
+     * const MAKE_WEBHOOK_URL = 'PEGA_AQUI_TU_WEBHOOK';
      * const leadFormMake = document.getElementById('form-servicios-erickddp');
      * const submitBtnMake = leadFormMake ? leadFormMake.querySelector('button[type="submit"]') : null;
      * if (leadFormMake && submitBtnMake) {

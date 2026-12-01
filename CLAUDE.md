@@ -32,11 +32,11 @@ Three files form the entire frontend:
   - Animated counters triggered on scroll (`.metric-number[data-target]`)
   - Flip cards: CSS-driven on desktop (hover), JS `IntersectionObserver` on mobile (touch devices)
   - Hero phrase cycling loop (sequential fade-in of `.phrase` spans)
-  - Contact form submission to Make.com webhook (`MAKE_WEBHOOK_URL` constant at line 167)
+  - Contact form webhook code (Make/n8n) is commented out; WhatsApp is the only contact channel
 
 ## Contact Form / Webhook
 
-The form (`#form-servicios-erickddp`) POSTs JSON to a Make.com webhook. The URL is hardcoded in `script.js:167`. Validation requires at least one of WhatsApp or email before sending. On success it resets the form; on failure it shows a WhatsApp fallback link.
+The webhook submission for `#form-servicios-erickddp` is disabled (commented out in `script.js`, URL redacted). Contact goes through WhatsApp. To re-enable, uncomment the block and paste a fresh webhook URL — never commit a live one, the repo is public.
 
 ## Deployment
 
@@ -45,4 +45,5 @@ Deployed via GitHub Pages. The `CNAME` file sets the custom domain. Pushing to `
 ## Legal Pages
 
 - `aviso-privacidad.html` — Privacy notice (linked from contact form and footer)
+- `saldo-a-favor.html` — Landing de preventa declaración anual 2026 (asalariados). Also served from n8n at `n8n.erickddp.com/webhook/saldo-a-favor`; keep both copies in sync.
 - `legal.html` — Contains Terms of Service (`#terminos`) and AI Ethics Protocol (`#etica`)
